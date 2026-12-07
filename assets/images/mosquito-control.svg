@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Mosquito Control and Standing Water Prevention Plate">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(248,248,241,0.06)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#287A45" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#173D2C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#173D2C"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(167,207,69,0.28)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#A7CF45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <circle cx="480" cy="360" r="220" fill="#1D4B36" stroke="#A7CF45" stroke-width="2"/>
+  <path d="M300 492 Q480 462 660 492" fill="none" stroke="#A7CF45" stroke-width="3" opacity="0.65"/>
+  <path d="M340 520 Q480 498 620 520" fill="none" stroke="#A7CF45" stroke-width="2" opacity="0.4"/>
+  <g transform="translate(480 340)">
+    <ellipse cx="-52" cy="-58" rx="88" ry="22" transform="rotate(-24 -52 -58)" fill="rgba(248,248,241,0.22)" stroke="#F8F8F1" stroke-width="2"/>
+    <ellipse cx="52" cy="-58" rx="88" ry="22" transform="rotate(24 52 -58)" fill="rgba(248,248,241,0.22)" stroke="#F8F8F1" stroke-width="2"/>
+    <path d="M-16 -24 L-96 -74 L-152 -24 M-20 -4 L-112 18 L-156 76 M-14 20 L-88 86 L-118 142" fill="none" stroke="#F8F8F1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 -24 L96 -74 L152 -24 M20 -4 L112 18 L156 76 M14 20 L88 86 L118 142" fill="none" stroke="#F8F8F1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="24" rx="14" ry="58" fill="#A7CF45"/>
+    <path d="M-12 2 H12 M-13 20 H13 M-11 38 H11 M-8 56 H8" stroke="#173D2C" stroke-width="3"/>
+    <circle cx="0" cy="-34" r="15" fill="#F8F8F1"/>
+    <line x1="0" y1="-49" x2="0" y2="-112" stroke="#A7CF45" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+</svg>

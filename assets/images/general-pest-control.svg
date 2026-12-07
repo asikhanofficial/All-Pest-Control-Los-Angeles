@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="General Pest Control Perimeter Shield Illustration">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(248,248,241,0.06)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#287A45" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#173D2C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#173D2C"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(167,207,69,0.28)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#A7CF45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <circle cx="480" cy="360" r="215" fill="#1D4B36" stroke="#A7CF45" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.7"/>
+  <circle cx="480" cy="360" r="165" fill="none" stroke="rgba(248,248,241,0.16)" stroke-width="1"/>
+  <path d="M480 120L660 192V345C660 468 583 565 480 604C377 565 300 468 300 345V192L480 120Z" fill="#21583E" stroke="#A7CF45" stroke-width="3"/>
+  <path d="M370 355L480 262L590 355V470H370V355Z" fill="#F8F8F1"/>
+  <path d="M348 362L480 248L612 362" fill="none" stroke="#173D2C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="448" y="388" width="64" height="82" rx="4" fill="#287A45"/>
+  <rect x="394" y="378" width="36" height="36" rx="3" fill="#A7CF45" opacity="0.85"/>
+  <rect x="530" y="378" width="36" height="36" rx="3" fill="#A7CF45" opacity="0.85"/>
+  <path d="M220 260H278M220 360H265M220 460H278M682 260H740M695 360H740M682 460H740" stroke="#A7CF45" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="220" cy="260" r="6" fill="#A7CF45"/><circle cx="220" cy="360" r="6" fill="#A7CF45"/><circle cx="220" cy="460" r="6" fill="#A7CF45"/>
+  <circle cx="740" cy="260" r="6" fill="#A7CF45"/><circle cx="740" cy="360" r="6" fill="#A7CF45"/><circle cx="740" cy="460" r="6" fill="#A7CF45"/>
+
+</svg>

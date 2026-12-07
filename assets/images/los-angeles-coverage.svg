@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Los Angeles County Pest Control Coverage Map">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(248,248,241,0.06)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#287A45" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#173D2C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#173D2C"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(167,207,69,0.28)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#A7CF45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <path d="M160 155 L460 135 L780 175 L825 415 L710 585 L520 560 L410 470 L250 435 L140 315 Z" fill="#21583E" stroke="#A7CF45" stroke-width="2.5"/>
+  <path d="M140 315 C220 355 245 410 315 445 C390 480 435 535 520 560" fill="none" stroke="#85C7B6" stroke-width="4" opacity="0.65"/>
+  <path d="M220 265 Q480 285 750 250 M310 150 Q440 355 560 560 M190 365 Q470 370 790 385" fill="none" stroke="rgba(248,248,241,0.22)" stroke-width="2" stroke-dasharray="7 6"/>
+  <circle cx="480" cy="350" r="24" fill="#A7CF45" stroke="#173D2C" stroke-width="4"/>
+  <circle cx="310" cy="240" r="14" fill="#F8F8F1" stroke="#287A45" stroke-width="3"/>
+  <circle cx="320" cy="375" r="14" fill="#F8F8F1" stroke="#287A45" stroke-width="3"/>
+  <circle cx="635" cy="260" r="14" fill="#F8F8F1" stroke="#287A45" stroke-width="3"/>
+  <circle cx="585" cy="465" r="14" fill="#F8F8F1" stroke="#287A45" stroke-width="3"/>
+  <circle cx="470" cy="485" r="14" fill="#F8F8F1" stroke="#287A45" stroke-width="3"/>
+
+</svg>

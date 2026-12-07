@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Property Pest Inspection Blueprint Illustration">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(23,61,44,0.07)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F2F3EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#F2F3EA"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(40,122,69,0.22)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#287A45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <rect x="190" y="130" width="580" height="460" rx="16" fill="#FFFFFF" stroke="#173D2C" stroke-width="3"/>
+  <path d="M240 245 H720 M240 475 H720 M480 185 V540" stroke="rgba(23,61,44,0.18)" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M275 300 L480 180 L685 300 V515 H275 V300 Z" fill="#F8F8F1" stroke="#173D2C" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="330" y="340" width="90" height="90" rx="6" fill="#E3EAD8" stroke="#287A45" stroke-width="2.5"/>
+  <rect x="540" y="340" width="90" height="90" rx="6" fill="#E3EAD8" stroke="#287A45" stroke-width="2.5"/>
+  <rect x="448" y="395" width="64" height="120" rx="4" fill="#287A45"/>
+  <circle cx="592" cy="365" r="78" fill="rgba(167,207,69,0.2)" stroke="#173D2C" stroke-width="5"/>
+  <path d="M648 421 L706 479" stroke="#173D2C" stroke-width="11" stroke-linecap="round"/>
+  <path d="M562 365 L584 387 L624 344" fill="none" stroke="#173D2C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

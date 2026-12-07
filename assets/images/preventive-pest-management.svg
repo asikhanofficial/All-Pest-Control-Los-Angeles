@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Year-Round Preventive Pest Management Cycle">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(248,248,241,0.06)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#287A45" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#173D2C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#173D2C"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(167,207,69,0.28)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#A7CF45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <circle cx="480" cy="360" r="210" fill="none" stroke="#A7CF45" stroke-width="3" stroke-dasharray="14 10"/>
+  <circle cx="480" cy="360" r="135" fill="#21583E" stroke="rgba(248,248,241,0.28)" stroke-width="2"/>
+  <circle cx="480" cy="150" r="34" fill="#F8F8F1" stroke="#287A45" stroke-width="4"/>
+  <circle cx="690" cy="360" r="34" fill="#F8F8F1" stroke="#287A45" stroke-width="4"/>
+  <circle cx="480" cy="570" r="34" fill="#F8F8F1" stroke="#287A45" stroke-width="4"/>
+  <circle cx="270" cy="360" r="34" fill="#F8F8F1" stroke="#287A45" stroke-width="4"/>
+  <path d="M480 280 C442 318 428 362 444 410 C468 428 492 428 516 410 C532 362 518 318 480 280 Z" fill="#A7CF45"/>
+  <path d="M480 302 V432" stroke="#173D2C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M480 348 L454 332 M480 378 L506 362" stroke="#173D2C" stroke-width="3.5" stroke-linecap="round"/>
+
+</svg>

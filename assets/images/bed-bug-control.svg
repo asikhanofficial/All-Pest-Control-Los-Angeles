@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Bed Bug Inspection and Treatment Plate">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(23,61,44,0.07)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F2F3EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#F2F3EA"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(40,122,69,0.22)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#287A45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <circle cx="480" cy="360" r="220" fill="#FFFFFF" stroke="#287A45" stroke-width="2"/>
+  <rect x="295" y="425" width="370" height="72" rx="14" fill="#E6E9DC" stroke="#173D2C" stroke-width="2.5"/>
+  <path d="M295 460 H665" stroke="#287A45" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="480" cy="300" r="126" fill="#F8F8F1" stroke="#173D2C" stroke-width="4"/>
+  <g transform="translate(480 305)">
+    <path d="M-16 -66 L-44 -94 M16 -66 L44 -94" stroke="#202820" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-28 -44 L-68 -60 M-34 -12 L-76 -8 M-30 22 L-66 48" stroke="#202820" stroke-width="4" stroke-linecap="round"/>
+    <path d="M28 -44 L68 -60 M34 -12 L76 -8 M30 22 L66 48" stroke="#202820" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="0" cy="14" rx="48" ry="56" fill="#7D2E1D"/>
+    <ellipse cx="0" cy="-46" rx="22" ry="16" fill="#5D2013"/>
+    <path d="M-40 -6 H40 M-45 14 H45 M-42 34 H42 M-28 52 H28" stroke="#45150C" stroke-width="2.5"/>
+  </g>
+  <path d="M568 388 L632 452" stroke="#173D2C" stroke-width="10" stroke-linecap="round"/>
+
+</svg>

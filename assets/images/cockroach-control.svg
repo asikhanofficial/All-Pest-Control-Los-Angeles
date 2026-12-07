@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Cockroach Extermination Entomology Plate">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(23,61,44,0.07)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F2F3EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="#F2F3EA"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+  <rect x="28" y="28" width="904" height="664" rx="18" fill="none" stroke="rgba(40,122,69,0.22)" stroke-width="1.5"/>
+  <path d="M28 64V28H64M896 28H932V64M932 656V692H896M64 692H28V656" fill="none" stroke="#287A45" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <circle cx="480" cy="360" r="220" fill="#FFFFFF" stroke="#287A45" stroke-width="2"/>
+  <circle cx="480" cy="360" r="192" fill="none" stroke="rgba(23,61,44,0.12)" stroke-width="1" stroke-dasharray="4 6"/>
+  <g transform="translate(480 375) rotate(-18)">
+    <path d="M-22 -125 C-65 -195 -125 -225 -165 -232" fill="none" stroke="#173D2C" stroke-width="3" stroke-linecap="round"/>
+    <path d="M22 -125 C65 -195 125 -225 165 -232" fill="none" stroke="#173D2C" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-38 -70 L-105 -115 L-138 -95 M-46 -20 L-122 -28 L-154 8 M-42 35 L-112 72 L-138 118" fill="none" stroke="#202820" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 -70 L105 -115 L138 -95 M46 -20 L122 -28 L154 8 M42 35 L112 72 L138 118" fill="none" stroke="#202820" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="22" rx="54" ry="118" fill="#5A331C"/>
+    <ellipse cx="0" cy="-86" rx="40" ry="30" fill="#3B2212"/>
+    <path d="M-28 -90 C-14 -106 14 -106 28 -90" fill="none" stroke="#A7CF45" stroke-width="3" opacity="0.7"/>
+    <path d="M0 -55 V138" stroke="#2D190D" stroke-width="3"/>
+    <path d="M-45 -18 Q0 -6 45 -18 M-50 25 Q0 38 50 25 M-44 68 Q0 80 44 68" fill="none" stroke="rgba(248,248,241,0.22)" stroke-width="2"/>
+    <path d="M-18 134 L-32 162 M18 134 L32 162" stroke="#202820" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+</svg>
